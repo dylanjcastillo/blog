@@ -124,6 +124,18 @@
     ]
   },
   {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/kasipa.html",
+      "/projects/king-of-the-prompt.html",
+      "/projects/estimator.html",
+      "/projects/aitheneum.html",
+      "/projects/ask-seneca.html",
+      "/projects/anchoring.html",
+      "/projects/task246.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/posts/matryoshka-vs-pca.html",
@@ -189,9 +201,5 @@
       "/til/install-alacritty-and-zellij-in-macos.html",
       "/til/live-components-with-django-and-htmx.html"
     ]
-  },
-  {
-    "listing": "/projects.html",
-    "items": []
   }
 ]
