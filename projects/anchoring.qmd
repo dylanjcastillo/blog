@@ -1,0 +1,19 @@
+---
+title: "Anchoring"
+description-meta: "Anchoring was a cognitive science experiment you could try in your browser. It's no longer online."
+image: images/anchoring/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+Anchoring was a cognitive science experiment, based on the one A. Tversky and D. Kahneman made in 1974. You had 10 seconds to give a rough estimate of a product of eight numbers.
+
+The instructions were lengthier and a bit confusing, so it got less traction than [the 2-4-6 task](task246.qmd).
+
+## Screenshots
+
+![The instructions](images/anchoring/home.webp)
+
+![The pop-up with the product to estimate](images/anchoring/experiment.webp)
+
+![The results you got once the 10 seconds were over](images/anchoring/results.webp)

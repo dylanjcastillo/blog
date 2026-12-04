@@ -243,4 +243,4 @@ if __name__ == "__main__":
 
 You can run Redis on Docker to run this script. It'll start adding notifications to the Redis channel, that you'll see flash on the page.
 
-This was fun. I ended up using a similar pattern in [AItheneum](https://aitheneum.iwanalabs.com/).
+This was fun. I ended up using a similar pattern in [AItheneum](https://dylancastillo.co/projects/aitheneum.html).

@@ -1,5 +1,5 @@
-- title: "kasipa (deepsheet v2)"
-  path: https://kasipa.com/
+- title: "kasipa (deepsheet v2, dead)"
+  path: projects/kasipa.qmd
   date: 2026-02-21
   categories: [NextJS, Pyodide, Mistral, Plotly]
   description: |
@@ -12,15 +12,15 @@
   description: |
     Python library that lets you simulate economic experiments using LLMs.
 
-- title: "King of the Prompt"
-  path: https://king.dylancastillo.co/
+- title: "King of the Prompt (dead)"
+  path: projects/king-of-the-prompt.qmd
   date: 2025-05-07
   categories: [GPT-4.1, OpenAI, React, Next.js, TailwindCSS]
   description: |
     A fun game to see if you're a good prompt engineer.
 
-- title: "Are you a good estimator?"
-  path: https://estimator.dylancastillo.co/
+- title: "Are you a good estimator? (dead)"
+  path: projects/estimator.qmd
   date: 2025-04-18
   categories: [React, Next.js, TailwindCSS]
   description: |
@@ -33,8 +33,8 @@
   description: |
     A digital companion for your grandma.
 
-- title: "AItheneum"
-  path: https://aitheneum.iwanalabs.com/
+- title: "AItheneum (dead)"
+  path: projects/aitheneum.qmd
   date: 2023-06-22
   categories: [Django, HTMX, OpenAI, LlamaIndex]
   description: |
@@ -54,8 +54,8 @@
   description: |
     AI real estate listing description generator. It reduces the time it takes to write a listing from 1 hour to 2 minutes.
 
-- title: "deepsheet"
-  path: https://deepsheet.dylancastillo.co/
+- title: "deepsheet (dead)"
+  path: projects/kasipa.qmd
   date: 2023-06-22
   categories: [Plotly, Pyodide, Litestar, ChatGPT]
   description: |
@@ -68,8 +68,8 @@
   description: |
     AI tool that helps you come up with cool titles for your startup. It generates a list of 20 potential titles, accompanied by fitting slogans, and checks if the corresponding .com domains are available. Then, it scores and ranks the titles for you.
 
-- title: "Ask Seneca"
-  path: https://seneca.dylancastillo.co/
+- title: "Ask Seneca (dead)"
+  path: projects/ask-seneca.qmd
   date: 2023-06-22
   categories: [GPT-3]
   description: |
@@ -110,19 +110,19 @@
   description: |
     A web app that helps physicians prepare for the Spanish medical residence entry exam. I made it to help my wife prepare for the exam while learning more about Django.
 
-- title: "Anchoring"
-  path: https://anchoring.dylancastillo.co/
+- title: "Anchoring (dead)"
+  path: projects/anchoring.qmd
   date: 2023-06-22
   categories: [cognitive science]
   description: |
     Another cognitive science experiment. The instructions were lengthier and a bit confusing, so it got less traction than the the 2-4-6 task.
 
-- title: "The 2-4-6 Task"
-  path: https://task246.dylancastillo.co/
+- title: "The 2-4-6 Task (dead)"
+  path: projects/task246.qmd
   date: 2023-06-22
   categories: [cognitive science]
   description: |
-    A fun [cognitive science experiment](https://en.wikipedia.org/wiki/Peter_Cathcart_Wason#Wason_and_the_2-4-6_Task) designed by Peter Wason in the 1970s. It sparked some [insightful discussions](https://www.reddit.com/r/SampleSize/comments/jhrnt8/casual_im_trying_to_replicate_a_famous_experiment/) on reddit. Try it yourself before reading about it!
+    A fun [cognitive science experiment](https://en.wikipedia.org/wiki/Peter_Cathcart_Wason#Wason_and_the_2-4-6_Task) designed by Peter Wason in the 1970s. It sparked some [insightful discussions](https://www.reddit.com/r/SampleSize/comments/jhrnt8/casual_im_trying_to_replicate_a_famous_experiment/) on reddit.
 
 - title: "Polituits"
   path: https://github.com/dylanjcastillo/twitter-sentiment-tracker

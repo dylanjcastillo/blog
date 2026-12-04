@@ -1,0 +1,4 @@
+# options specified here will apply to all project pages in this folder
+
+# Lightbox, so screenshots can be opened at full size
+lightbox: true

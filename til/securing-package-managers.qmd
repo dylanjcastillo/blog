@@ -7,7 +7,7 @@ categories:
   - security
 ---
 
-While I use Claude Code to build [crappy forms](https://estimator.dylancastillo.co/), real hackers use it to make money.
+While I use Claude Code to build [crappy forms](https://dylancastillo.co/projects/estimator.html), real hackers use it to make money.
 
 [Supply](https://futuresearch.ai/blog/litellm-attack-transcript/) [chain](https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan) [attacks](https://www.paloaltonetworks.com/blog/cloud-security/trivy-supply-chain-attack/) have become so common these days that I had to learn they’re not about an Amazon delivery guy crashing into my front door.
 

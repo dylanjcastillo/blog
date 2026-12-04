@@ -182,3 +182,6 @@ _extras/matryoshka-vs-pca/data/analysis/*
 
 # Scheduled posts stay local until published (scripts/publish_scheduled.py)
 /_scheduled/
+
+# Raw screenshots of retired projects stay local (the published copies are in projects/images/)
+/_screenshots/

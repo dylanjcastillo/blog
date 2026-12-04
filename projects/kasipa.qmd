@@ -1,0 +1,29 @@
+---
+title: "kasipa"
+description-meta: "kasipa was an AI data analyst that helped you analyze data and make graphs. It's no longer online."
+image: images/kasipa/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+kasipa was an AI data analyst that helped you analyze data and make graphs. You uploaded a spreadsheet, asked questions about your data in plain English, and got charts and tables back. It was the successor of deepsheet.
+
+Built with Next.js, Pyodide, Mistral, and Plotly.
+
+## Screenshots
+
+![The landing page](images/kasipa/home.webp)
+
+![The Explore view, where you uploaded a file to get started](images/kasipa/explore.webp)
+
+![Asking for a chart in the chat, using the sample data](images/kasipa/explore-chat.webp)
+
+These are some of the charts I made with it:
+
+![Study hours vs. productivity](images/kasipa/chart-study-hours.webp)
+
+![Bitcoin prices](images/kasipa/chart-bitcoin.webp)
+
+![Risk regime share by quarter](images/kasipa/chart-risk-regime.webp)
+
+![How big is $12T?](images/kasipa/chart-12t.webp)

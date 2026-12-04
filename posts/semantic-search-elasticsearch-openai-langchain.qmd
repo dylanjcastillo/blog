@@ -27,7 +27,7 @@ comments:
 
 [LangChain](https://github.com/hwchase17/langchain) is the new cool kid on the block. It's a library designed to help you interact with Large Language Models (LLMs). Up until recently, I was building most things from scratch when working with LLMs, so I decided to give LangChain a try.
 
-After a [few](https://deepsheet.dylancastillo.co/) [projects](https://namemancer.dylancastillo.co/) using it, I'm truly impressed. It simplifies many of the routine tasks associated with working with LLMs, such as extracting text from documents or indexing them in a vector database. If you're working with LLMs today, LangChain can save you hours of work.
+After a [few](https://dylancastillo.co/projects/kasipa.html) [projects](https://namemancer.dylancastillo.co/) using it, I'm truly impressed. It simplifies many of the routine tasks associated with working with LLMs, such as extracting text from documents or indexing them in a vector database. If you're working with LLMs today, LangChain can save you hours of work.
 
 However, one drawback is that its [documentation](https://python.langchain.com/en/latest/), despite being extensive, can be scattered and difficult for newcomers to comprehend. Moreover, most of the content online focuses on the latest generation of vector databases. Since many organizations still use older, but battle-tested technologies such as [Elasticsearch](https://www.elastic.co/) and I decided to write a tutorial using it.
 
