@@ -1,0 +1,17 @@
+---
+title: "Ask Seneca"
+description-meta: "Ask Seneca was a GPT-based stoic philosopher who gave you life advice based on Seneca's writings. It's no longer online."
+image: images/ask-seneca/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+Ask Seneca was a GPT-based stoic philosopher who gave you life advice based on Seneca's writings. It also gave you the sources it used to answer your questions. It was featured in [The Economist](https://www.economist.com/business/2023/02/28/investors-are-going-nuts-for-chatgpt-ish-artificial-intelligence).
+
+Built with GPT-3.
+
+## Screenshots
+
+![The landing page](images/ask-seneca/home.webp)
+
+![Asking one of the suggested questions](images/ask-seneca/question.webp)

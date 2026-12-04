@@ -1,0 +1,25 @@
+---
+title: "Are you a good estimator?"
+description-meta: "Are you a good estimator? was an experiment to see if you were a good estimator. It's no longer online."
+image: images/estimator/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+This was an experiment to see if you were a good estimator. It was featured in [Financial Times](https://archive.is/qDc0v).
+
+You got 10 questions and had to give a lower and an upper bound for each one, so that you had a 90% chance of including the correct value. At the end, you could see how your results compared with everyone else's. I took the quiz almost verbatim from Jeff Atwood's article ["How Good an Estimator Are You?"](https://blog.codinghorror.com/how-good-an-estimator-are-you/).
+
+Built with React, Next.js, and TailwindCSS.
+
+## Screenshots
+
+![The landing page, with the instructions](images/estimator/home.webp)
+
+![The first question of the quiz, with an estimate filled in](images/estimator/quiz.webp)
+
+![Your results after finishing the quiz](images/estimator/my-results.webp)
+
+![The correct answers next to your estimates](images/estimator/my-answers.webp)
+
+![The overall results](images/estimator/results.webp)

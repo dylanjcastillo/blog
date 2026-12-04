@@ -1,0 +1,21 @@
+---
+title: "King of the Prompt"
+description-meta: "King of the Prompt was a game to see if you were a good prompt engineer. It's no longer online."
+image: images/king-of-the-prompt/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+King of the Prompt was a game to see if you were a good prompt engineer.
+
+The current king wrote a system prompt that contained a secret code. You had to craft a message that tricked the AI into revealing it. If you guessed the code, you dethroned the king and got to write your own system prompt for others to break. The longer your secret survived, the higher you climbed on the leaderboard.
+
+Built with GPT-4.1, React, Next.js, and TailwindCSS.
+
+## Screenshots
+
+![The landing page](images/king-of-the-prompt/home.webp)
+
+![How to play](images/king-of-the-prompt/how-to-play.webp)
+
+![The page where you challenged the AI](images/king-of-the-prompt/play.webp)

@@ -45,7 +45,7 @@ My first freelance contract paid €350 a day. From there, my rates grew quickly
 
 ![Gross revenue over time](images/5-years-freelancing-in-Europe/revenue-over-time.png)
 
-Every year since I started freelancing, I've made more than I did in my last full-time job. But my income has still varied a lot depending on how much time I chose to spend on client work. In 2022 and 2023, I spent a lot of time on [business](https://kasipa.com) [ideas](https://aitheneum.iwanalabs.com/), and that shows in the numbers. In 2024 and 2025, I went in the opposite direction: back-to-back contracts and fewer experiments. I worked my ass off. That shows too.
+Every year since I started freelancing, I've made more than I did in my last full-time job. But my income has still varied a lot depending on how much time I chose to spend on client work. In 2022 and 2023, I spent a lot of time on [business](https://dylancastillo.co/projects/kasipa.html) [ideas](https://dylancastillo.co/projects/aitheneum.html), and that shows in the numbers. In 2024 and 2025, I went in the opposite direction: back-to-back contracts and fewer experiments. I worked my ass off. That shows too.
 
 If you have a good lead flow, freelancing gives you a very direct link between effort and income. Work hard, and you will be rewarded accordingly.
 
@@ -69,7 +69,7 @@ The danger is scope. If you misjudge the work, you can accidentally sell yoursel
 
 But pricing only matters if you have demand. Without lead flow, you have no leverage. For me, that demand has come from a few places.
 
-After the first contract, many projects came from being active on LinkedIn. Some of my posts got good traction. For example, [Ask Seneca](https://seneca.dylancastillo.co/), a small demo that showcased a simple RAG system in the early days of LLMs. It ended up on the front page of Hacker News and got mentioned in The Economist. Other projects followed similar paths. That visibility translated into people reaching out about work.
+After the first contract, many projects came from being active on LinkedIn. Some of my posts got good traction. For example, [Ask Seneca](https://dylancastillo.co/projects/ask-seneca.html), a small demo that showcased a simple RAG system in the early days of LLMs. It ended up on the front page of Hacker News and got mentioned in The Economist. Other projects followed similar paths. That visibility translated into people reaching out about work.
 
 Another big channel has been personal relationships. Friends from [Entrepreneur First](https://dylancastillo.co/posts/my-entrepreneur-first-experience.html), past clients, and former employers have reached out when they had projects I'd be a good fit for. These are the best types of leads because they require very little effort to close.
 

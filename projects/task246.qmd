@@ -1,0 +1,21 @@
+---
+title: "The 2-4-6 Task"
+description-meta: "The 2-4-6 Task was a cognitive science experiment you could try in your browser. It's no longer online."
+image: images/task246/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+The 2-4-6 Task was a fun [cognitive science experiment](https://en.wikipedia.org/wiki/Peter_Cathcart_Wason#Wason_and_the_2-4-6_Task) designed by Peter Wason in the 1970s. It sparked some [insightful discussions](https://www.reddit.com/r/SampleSize/comments/jhrnt8/casual_im_trying_to_replicate_a_famous_experiment/) on reddit.
+
+You started with the sequence 2, 4, 6, which fit a rule I had in mind. You could suggest any sequence of three numbers, and the app told you whether it fit the rule or not. Once you thought you had figured out the rule, you could check the answer.
+
+## Screenshots
+
+![The instructions and the form to test a sequence](images/task246/home.webp)
+
+![A sequence that fit the rule](images/task246/sequence-fits.webp)
+
+![A sequence that didn't fit the rule](images/task246/sequence-does-not-fit.webp)
+
+![The rule, and how many people said they had guessed it](images/task246/rule.webp)

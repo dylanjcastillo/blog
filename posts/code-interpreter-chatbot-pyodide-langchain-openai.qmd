@@ -25,7 +25,7 @@ comments:
     issue-term: pathname
 ---
 
-OpenAI has been giving access to users to the [Code Interpreter](https://wgmimedia.com/chatgpt-code-interpreter-plugin/) plugin and people are loving it. I wanted to replicate it outside of ChatGPT, so I created my own (simpler) version, specifically to [analyze and visualize data](https://deepsheet.dylancastillo.co/).
+OpenAI has been giving access to users to the [Code Interpreter](https://wgmimedia.com/chatgpt-code-interpreter-plugin/) plugin and people are loving it. I wanted to replicate it outside of ChatGPT, so I created my own (simpler) version, specifically to [analyze and visualize data](https://dylancastillo.co/projects/kasipa.html).
 
 Following that, I figured more people might be interested in building user-facing chatbots capable of running code in the browser. So I put together this tutorial. It will teach you how to create a simple but powerful chatbot that uses Pyodide, LangChain, and OpenAI to generate and run code in the browser for a user.
 

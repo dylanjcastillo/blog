@@ -1,0 +1,25 @@
+---
+title: "AItheneum"
+description-meta: "AItheneum was a collection of classic books enhanced with AI. It's no longer online."
+image: images/aitheneum/home.webp
+---
+
+{{< include _shutdown.md >}}
+
+AItheneum was a collection of classic books enhanced with AI to make them easier to read and understand.
+
+You could choose a reading level (easy, medium, or the original text), highlight a passage to ask for an explanation, and search the book for topics like "religion" or "justice".
+
+Built with Django, HTMX, OpenAI, and LlamaIndex.
+
+## Screenshots
+
+![The book collection](images/aitheneum/home.webp)
+
+![Reading Thus Spoke Zarathustra](images/aitheneum/book.webp)
+
+![The same passage at the easy reading level](images/aitheneum/reading-level-easy.webp)
+
+![Highlighting a passage to ask for an explanation](images/aitheneum/highlight.webp)
+
+![The instructions you got when you opened a book](images/aitheneum/book-how-to-use.webp)
