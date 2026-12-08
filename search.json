@@ -11,7 +11,7 @@
     "href": "projects/task246.html",
     "title": "The 2-4-6 Task",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nThe 2-4-6 Task was a fun cognitive science experiment designed by Peter Wason in the 1970s. It sparked some insightful discussions on reddit.\nYou started with the sequence 2, 4, 6, which fit a rule I had in mind. You could suggest any sequence of three numbers, and the app told you whether it fit the rule or not. Once you thought you had figured out the rule, you could check the answer."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nThe 2-4-6 Task was a fun cognitive science experiment designed by Peter Wason in the 1970s. It sparked some insightful discussions on reddit.\nYou started with the sequence 2, 4, 6, which fit a rule I had in mind. You could suggest any sequence of three numbers, and the app told you whether it fit the rule or not. Once you thought you had figured out the rule, you could check the answer."
   },
   {
     "objectID": "projects/task246.html#screenshots",
@@ -25,7 +25,7 @@
     "href": "projects/aitheneum.html",
     "title": "AItheneum",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nAItheneum was a collection of classic books enhanced with AI to make them easier to read and understand.\nYou could choose a reading level (easy, medium, or the original text), highlight a passage to ask for an explanation, and search the book for topics like “religion” or “justice”.\nBuilt with Django, HTMX, OpenAI, and LlamaIndex."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nAItheneum was a collection of classic books enhanced with AI to make them easier to read and understand.\nYou could choose a reading level (easy, medium, or the original text), highlight a passage to ask for an explanation, and search the book for topics like “religion” or “justice”.\nBuilt with Django, HTMX, OpenAI, and LlamaIndex."
   },
   {
     "objectID": "projects/aitheneum.html#screenshots",
@@ -39,7 +39,7 @@
     "href": "projects/kasipa.html",
     "title": "kasipa",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nkasipa was an AI data analyst that helped you analyze data and make graphs. You uploaded a spreadsheet, asked questions about your data in plain English, and got charts and tables back. It was the successor of deepsheet.\nBuilt with Next.js, Pyodide, Mistral, and Plotly."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nkasipa was an AI data analyst that helped you analyze data and make graphs. You uploaded a spreadsheet, asked questions about your data in plain English, and got charts and tables back. It was the successor of deepsheet.\nBuilt with Next.js, Pyodide, Mistral, and Plotly."
   },
   {
     "objectID": "projects/kasipa.html#screenshots",
@@ -4512,7 +4512,7 @@
     "href": "projects/estimator.html",
     "title": "Are you a good estimator?",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nThis was an experiment to see if you were a good estimator. It was featured in Financial Times.\nYou got 10 questions and had to give a lower and an upper bound for each one, so that you had a 90% chance of including the correct value. At the end, you could see how your results compared with everyone else’s. I took the quiz almost verbatim from Jeff Atwood’s article “How Good an Estimator Are You?”.\nBuilt with React, Next.js, and TailwindCSS."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nThis was an experiment to see if you were a good estimator. It was featured in Financial Times.\nYou got 10 questions and had to give a lower and an upper bound for each one, so that you had a 90% chance of including the correct value. At the end, you could see how your results compared with everyone else’s. I took the quiz almost verbatim from Jeff Atwood’s article “How Good an Estimator Are You?”.\nBuilt with React, Next.js, and TailwindCSS."
   },
   {
     "objectID": "projects/estimator.html#screenshots",
@@ -4526,7 +4526,7 @@
     "href": "projects/ask-seneca.html",
     "title": "Ask Seneca",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nAsk Seneca was a GPT-based stoic philosopher who gave you life advice based on Seneca’s writings. It also gave you the sources it used to answer your questions. It was featured in The Economist.\nBuilt with GPT-3."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nAsk Seneca was a GPT-based stoic philosopher who gave you life advice based on Seneca’s writings. It also gave you the sources it used to answer your questions. It was featured in The Economist.\nBuilt with GPT-3."
   },
   {
     "objectID": "projects/ask-seneca.html#screenshots",
@@ -4540,7 +4540,7 @@
     "href": "projects/anchoring.html",
     "title": "Anchoring",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nAnchoring was a cognitive science experiment, based on the one A. Tversky and D. Kahneman made in 1974. You had 10 seconds to give a rough estimate of a product of eight numbers.\nThe instructions were lengthier and a bit confusing, so it got less traction than the 2-4-6 task."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nAnchoring was a cognitive science experiment, based on the one A. Tversky and D. Kahneman made in 1974. You had 10 seconds to give a rough estimate of a product of eight numbers.\nThe instructions were lengthier and a bit confusing, so it got less traction than the 2-4-6 task."
   },
   {
     "objectID": "projects/anchoring.html#screenshots",
@@ -4554,7 +4554,7 @@
     "href": "projects/king-of-the-prompt.html",
     "title": "King of the Prompt",
     "section": "",
-    "text": "NoteThis project is no longer online\n\n\n\nGiven the number of vulnerabilities coming up each day, I decided to take down all my side projects that ran on a VPS. This was one of them.\nThis page is what’s left of it. You can find the rest of my projects here.\nKing of the Prompt was a game to see if you were a good prompt engineer.\nThe current king wrote a system prompt that contained a secret code. You had to craft a message that tricked the AI into revealing it. If you guessed the code, you dethroned the king and got to write your own system prompt for others to break. The longer your secret survived, the higher you climbed on the leaderboard.\nBuilt with GPT-4.1, React, Next.js, and TailwindCSS."
+    "text": "NoteThis project is no longer online\n\n\n\nWith new vulnerabilities coming up every day, I’ve decided to stop maintaining my VPS-hosted side projects. This page is what’s left of them.\nYou can find the rest of my projects here.\nKing of the Prompt was a game to see if you were a good prompt engineer.\nThe current king wrote a system prompt that contained a secret code. You had to craft a message that tricked the AI into revealing it. If you guessed the code, you dethroned the king and got to write your own system prompt for others to break. The longer your secret survived, the higher you climbed on the leaderboard.\nBuilt with GPT-4.1, React, Next.js, and TailwindCSS."
   },
   {
     "objectID": "projects/king-of-the-prompt.html#screenshots",
